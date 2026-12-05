@@ -1,0 +1,397 @@
+{
+  "schemaVersion": "1.1",
+  "symbol": "BTCUSDT",
+  "generatedAtUtc": "2026-12-05T13:59:34.018800+00:00",
+  "modelTrainedAtUtc": "2026-11-29T02:58:15.573411+00:00",
+  "btcPrice": 41328.11,
+  "onchainContext": {
+    "asOfDate": "2026-12-05",
+    "activeAddresses": 613584.0,
+    "txTransferUsd": 23756415308.70342,
+    "stablecoinMcapUsd": 241285159972.22574,
+    "stablecoin7dChgPct": -0.74,
+    "fearGreed": 9.0,
+    "mempool": {
+      "fastest_fee_sat": 3.0,
+      "half_hour_fee_sat": 1.0,
+      "hour_fee_sat": 1.0,
+      "mempool_tx_count": 87814.0,
+      "mempool_vsize_mb": 32.71
+    },
+    "futures": {
+      "open_interest_btc": null,
+      "top_ls_ratio": null,
+      "global_ls_ratio": null
+    },
+    "macro": {
+      "nasdaq5dPct": -1.19,
+      "dxy5dPct": 0.49
+    },
+    "okx": {
+      "oiUsd": 2207953680.0,
+      "lsRatio": 2.53
+    }
+  },
+  "horizons": {
+    "intraday": {
+      "horizon": "intraday",
+      "labelEs": "Rápido (Intraday 1h–12h)",
+      "timeframe": "1h",
+      "regimeEs": "Tendencia Fuerte",
+      "lastCandleCloseUtc": "2026-12-05T12:59:59.999000+00:00",
+      "price": 41328.11,
+      "verdict": "ESPERAR",
+      "verdictEs": "ESPERAR CONFIRMACIÓN (Sin ventaja estadística neta)",
+      "probLongPct": 31.2,
+      "probShortPct": 28.7,
+      "evLongPct": -0.86,
+      "evShortPct": -1.177,
+      "plan": null,
+      "walkForward": {
+        "long": {
+          "trades": 8,
+          "winRatePct": 62.5,
+          "expectancyPct": 0.532,
+          "profitFactor": 2.64,
+          "totalReturnPct": 4.27,
+          "maxDrawdownPct": 1.67,
+          "edgeValidated": false,
+          "oosAuc": 0.494,
+          "oosBrier": 0.2246,
+          "oosSamples": 7745
+        },
+        "short": {
+          "trades": 18,
+          "winRatePct": 44.4,
+          "expectancyPct": 0.049,
+          "profitFactor": 1.13,
+          "totalReturnPct": 0.81,
+          "maxDrawdownPct": 3.22,
+          "edgeValidated": true,
+          "oosAuc": 0.478,
+          "oosBrier": 0.2353,
+          "oosSamples": 7745
+        }
+      },
+      "topDrivers": [
+        {
+          "feature": "body_pct",
+          "label": "Cuerpo de la vela (convicción direccional)",
+          "category": "Técnico / Flujo",
+          "zScore": -11.59,
+          "state": "MUY BAJO",
+          "rawValue": -0.05176
+        },
+        {
+          "feature": "atr_14_pct",
+          "label": "Volatilidad real (ATR%)",
+          "category": "Técnico / Flujo",
+          "zScore": 11.47,
+          "state": "MUY ALTO",
+          "rawValue": 0.03636
+        },
+        {
+          "feature": "ret_1",
+          "label": "Impulso de la última vela",
+          "category": "Técnico / Flujo",
+          "zScore": -11.32,
+          "state": "MUY BAJO",
+          "rawValue": -0.05052
+        },
+        {
+          "feature": "ema_cross_21_50",
+          "label": "Cruce de medias (EMA 21 vs EMA 50)",
+          "category": "Técnico / Flujo",
+          "zScore": -10.66,
+          "state": "MUY BAJO",
+          "rawValue": -0.08201
+        }
+      ],
+      "historicalAnalogs": {
+        "count": 10,
+        "analogs": [
+          {
+            "date": "2026-02-05",
+            "price": 66181.69,
+            "similarityPct": 93.5,
+            "fwdReturnPct": 0.34,
+            "longWon": false,
+            "shortWon": true,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-06-05",
+            "price": 59395.99,
+            "similarityPct": 92.3,
+            "fwdReturnPct": 2.34,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2025-11-21",
+            "price": 82207.84,
+            "similarityPct": 91.6,
+            "fwdReturnPct": 3.62,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-11-21",
+            "price": 56740.43,
+            "similarityPct": 90.1,
+            "fwdReturnPct": 5.65,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2025-11-14",
+            "price": 94377.47,
+            "similarityPct": 88.8,
+            "fwdReturnPct": 1.62,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2025-10-11",
+            "price": 110384.61,
+            "similarityPct": 88.3,
+            "fwdReturnPct": 0.72,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-06-06",
+            "price": 60101.27,
+            "similarityPct": 86.9,
+            "fwdReturnPct": 1.12,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-06-02",
+            "price": 66385.2,
+            "similarityPct": 86.8,
+            "fwdReturnPct": 1.37,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-06-26",
+            "price": 58561.99,
+            "similarityPct": 86.8,
+            "fwdReturnPct": 1.76,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2025-11-04",
+            "price": 100542.64,
+            "similarityPct": 86.0,
+            "fwdReturnPct": 1.44,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          }
+        ],
+        "summary": {
+          "count": 10,
+          "avgReturnPct": 2.0,
+          "medianReturnPct": 1.53,
+          "positiveRatePct": 100.0,
+          "longTargetHitPct": 50.0,
+          "shortTargetHitPct": 10.0,
+          "bestReturnPct": 5.65,
+          "worstReturnPct": 0.34
+        }
+      }
+    },
+    "swing": {
+      "horizon": "swing",
+      "labelEs": "Tendencia (Swing 1–5+ días)",
+      "timeframe": "4h",
+      "regimeEs": "Tendencia Fuerte",
+      "lastCandleCloseUtc": "2026-12-05T11:59:59.999000+00:00",
+      "price": 43469.83,
+      "verdict": "ESPERAR",
+      "verdictEs": "ESPERAR CONFIRMACIÓN (Sin ventaja estadística neta)",
+      "probLongPct": 35.8,
+      "probShortPct": 36.1,
+      "evLongPct": 0.082,
+      "evShortPct": 0.143,
+      "plan": null,
+      "walkForward": {
+        "long": {
+          "trades": 112,
+          "winRatePct": 38.4,
+          "expectancyPct": 0.03,
+          "profitFactor": 1.02,
+          "totalReturnPct": -1.96,
+          "maxDrawdownPct": 29.04,
+          "edgeValidated": false,
+          "oosAuc": 0.507,
+          "oosBrier": 0.2338,
+          "oosSamples": 6418
+        },
+        "short": {
+          "trades": 56,
+          "winRatePct": 44.6,
+          "expectancyPct": 0.249,
+          "profitFactor": 1.25,
+          "totalReturnPct": 13.03,
+          "maxDrawdownPct": 16.39,
+          "edgeValidated": true,
+          "oosAuc": 0.524,
+          "oosBrier": 0.2319,
+          "oosSamples": 6418
+        }
+      },
+      "topDrivers": [
+        {
+          "feature": "bb_width_20",
+          "label": "Compresión/Expansión de volatilidad (Bollinger)",
+          "category": "Técnico / Flujo",
+          "zScore": 8.02,
+          "state": "MUY ALTO",
+          "rawValue": 0.4278
+        },
+        {
+          "feature": "ema_21_dist",
+          "label": "Distancia a la media rápida (EMA 21)",
+          "category": "Técnico / Flujo",
+          "zScore": -6.7,
+          "state": "MUY BAJO",
+          "rawValue": -0.15646
+        },
+        {
+          "feature": "ret_24",
+          "label": "Tendencia de las últimas 24 velas",
+          "category": "Técnico / Flujo",
+          "zScore": -6.47,
+          "state": "MUY BAJO",
+          "rawValue": -0.34245
+        },
+        {
+          "feature": "atr_14_pct",
+          "label": "Volatilidad real (ATR%)",
+          "category": "Técnico / Flujo",
+          "zScore": 6.43,
+          "state": "MUY ALTO",
+          "rawValue": 0.0546
+        }
+      ],
+      "historicalAnalogs": {
+        "count": 10,
+        "analogs": [
+          {
+            "date": "2026-11-15",
+            "price": 64748.3,
+            "similarityPct": 87.7,
+            "fwdReturnPct": -8.14,
+            "longWon": false,
+            "shortWon": true,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-11-21",
+            "price": 56740.43,
+            "similarityPct": 84.8,
+            "fwdReturnPct": 7.12,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-11-14",
+            "price": 65742.01,
+            "similarityPct": 83.8,
+            "fwdReturnPct": -4.01,
+            "longWon": false,
+            "shortWon": true,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-11-20",
+            "price": 59475.47,
+            "similarityPct": 81.5,
+            "fwdReturnPct": -1.9,
+            "longWon": false,
+            "shortWon": true,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2022-06-15",
+            "price": 20722.92,
+            "similarityPct": 76.2,
+            "fwdReturnPct": -3.07,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2022-06-14",
+            "price": 21994.56,
+            "similarityPct": 75.9,
+            "fwdReturnPct": -10.47,
+            "longWon": false,
+            "shortWon": true,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2022-11-10",
+            "price": 16397.57,
+            "similarityPct": 74.3,
+            "fwdReturnPct": 2.34,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2026-06-04",
+            "price": 62545.99,
+            "similarityPct": 73.9,
+            "fwdReturnPct": 0.26,
+            "longWon": false,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2022-06-18",
+            "price": 18067.6,
+            "similarityPct": 72.5,
+            "fwdReturnPct": 15.73,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          },
+          {
+            "date": "2022-05-12",
+            "price": 28193.4,
+            "similarityPct": 72.0,
+            "fwdReturnPct": 7.87,
+            "longWon": true,
+            "shortWon": false,
+            "fearGreed": 11.0
+          }
+        ],
+        "summary": {
+          "count": 10,
+          "avgReturnPct": 0.57,
+          "medianReturnPct": -0.82,
+          "positiveRatePct": 50.0,
+          "longTargetHitPct": 40.0,
+          "shortTargetHitPct": 40.0,
+          "bestReturnPct": 15.73,
+          "worstReturnPct": -10.47
+        }
+      }
+    }
+  }
+}
